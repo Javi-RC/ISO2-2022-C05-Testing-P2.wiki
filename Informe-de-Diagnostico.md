@@ -6,7 +6,7 @@ La medida de cobertura actual es 74% en instrucciones y 76% en condiciones. Tal 
 
 ![image](https://user-images.githubusercontent.com/92325257/209202764-e2ba9856-2b8d-4573-afc5-468b7162c4d0.png)
 
-Para el mantenimientos tomaremos como avance  que estos porcentajes se vean igualados o superados, es decir que no bajen. 
+Para el mantenimiento tomaremos como avance  que estos porcentajes se vean igualados o superados, es decir que no bajen. 
 
 # Definición del plan de mantenimiento
 
@@ -22,7 +22,7 @@ Todos los cambios son viables ya que no requieren muchas horas.
 
 
 # Registros de aprobación de los cambios, correcciones y prioridad dada
-El coordinador Enrique Javier Villar Cea ha dado permiso a Javier Rodriguez Castellano para crear los isuues
+El coordinador Enrique Javier Villar Cea ha dado permiso a Javier Rodriguez Castellano para crear los issues
 Tras la aprobación de los cambios la asignación y prioridad  queda dada por la siguiente imagen:
 
 Asignación:
@@ -38,7 +38,7 @@ Asignación:
 El plan de mantenimiento comienza 21/12/2022 y acaba 22/12/2022.
 
 Se creará un issue para cada una de las violaciones y tras cerrarlas se hará las ramas de mantenimiento y de está una para cada desarrollador.
-Tras cerrar los issue se harán las pull request correspondientes y se comprobara que el mantemnimiento se ha realizado de forma satisfastoria mediante la comprobación de la cobertura inicial y final, ademas de las posibles violaciones que se mantengan en el proyecto.
+Tras cerrar los issue se harán las pull request correspondientes y se comprobara que el mantenimiento se ha realizado de forma satisfactoria mediante la comprobación de la cobertura inicial y final, además de las posibles violaciones que se mantengan en el proyecto.
 
 #  Explicación de los cambios y correcciones que se han seleccionado
 
