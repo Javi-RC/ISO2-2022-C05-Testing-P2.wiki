@@ -30,6 +30,14 @@ Asignación:
 # Asignación de las responsabilidades
 
 El plan de mantenimiento comienza 21/12/2022 y acaba 22/12/2022.
+
 Se creará un issue para cada una de las violaciones y tras cerrarlas se hará las ramas de mantenimiento y de está una para cada desarrollador.
-Tras cerrar los issue se harán las pull request correspondientes y se comprobara que el mantemnimiento se ha realizado de forma satisfastoria mediante la comprobación de la cobertura inicial y final, ademas de las posibles violaciones que se mantengan en el proyecto 
+Tras cerrar los issue se harán las pull request correspondientes y se comprobara que el mantemnimiento se ha realizado de forma satisfastoria mediante la comprobación de la cobertura inicial y final, ademas de las posibles violaciones que se mantengan en el proyecto.
+
+#  Explicación de los cambios y correcciones que se han seleccionado
+
+Hemos decidido elegir este tipo de cambios debido a que, para trabajar en el futuro con esta aplicación podría salir bastante problemas, por ejemplo:
+
+* *Nombre de Varibles:*
+Tenemos bastantes variables sin nombres significativos, por ejemplo dentro de la clase de triangulo, los lados vienen nombrados solamente por 'a', 'b' y 'c'. Si bien nosotros sabemos que estas se refieren a los lados no podemos tener ningún tipo de garantía de que otro programador lo sepa, o que simplemente dentro de unos meses nos sigamos acordando. La solución a este problema sería cambiar el nombre de las variables por 'ladoA', 'ladoB' y 'ladoC' 
 
