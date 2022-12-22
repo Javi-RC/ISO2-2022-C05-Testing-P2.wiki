@@ -38,7 +38,10 @@ Tras cerrar los issue se harán las pull request correspondientes y se comprobar
 #  Explicación de los cambios y correcciones que se han seleccionado
 
 Hemos decidido elegir este tipo de cambios debido a que, para trabajar en el futuro con esta aplicación podría salir bastante problemas, por ejemplo:
+* **Nombre de Clase:**
+Tenemos el nombre por defecto de la clase 'App' lo cual evidentemente puede traer algún problema en el futuro. Esto se puede solucionar cambiando el nombre o borrando la clase.
+* **Añadir/eliminar variables:**
 
-* *Nombre de Varibles:*
+* **Nombre de Variables:**
 Tenemos bastantes variables sin nombres significativos, por ejemplo dentro de la clase de triangulo, los lados vienen nombrados solamente por 'a', 'b' y 'c'. Si bien nosotros sabemos que estas se refieren a los lados no podemos tener ningún tipo de garantía de que otro programador lo sepa, o que simplemente dentro de unos meses nos sigamos acordando. La solución a este problema sería cambiar el nombre de las variables por 'ladoA', 'ladoB' y 'ladoC' 
 
