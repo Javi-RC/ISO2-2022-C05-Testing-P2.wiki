@@ -17,6 +17,7 @@ Todos los cambios son viables ya que no requieren muchas horas.
 
 
 # Registros de aprobación de los cambios, correcciones y prioridad dada
+El coordinador Enrique Javier Villar Cea ha dado permiso a Javier Rodriguez Castellano para crear los isuues
 Tras la aprobación de los cambios la asignación y prioridad  queda dada por la siguiente imagen:
 
 Asignación:
