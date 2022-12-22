@@ -60,6 +60,7 @@ Tras solucionar todos lo errores anteriormente explicados vamos a proceder a com
 
 En primer lugar comprobamos si hemos conseguido hacer algún avance. Para ello analizaremos la cobertura obtenida en ambos casos.
 
-https://cdn.discordapp.com/attachments/772129264417374228/1055553398679814314/image.png
+![image](https://user-images.githubusercontent.com/92325257/209204521-a96f7902-3139-4c27-b764-1c06d6d43549.png)
+
 
 Como se puede observar hemos tenido una subida del 26% en cobertura de instrucciones, aunque la cobertura de condiciones no se ha visto modificado, este ha sido un gran avance, aunque aun hay que comprobar si han cumplido con sus objetivos, ya que la cobertura de instrucciones no se puede mejorar mas.
