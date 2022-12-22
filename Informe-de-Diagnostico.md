@@ -41,6 +41,10 @@ Hemos decidido elegir este tipo de cambios debido a que, para trabajar en el fut
 * **Nombre de Clase:**
 Tenemos el nombre por defecto de la clase 'App' lo cual evidentemente puede traer algún problema en el futuro. Esto se puede solucionar cambiando el nombre o borrando la clase.
 * **Añadir/eliminar variables:**
+En la primera versión del código tenemos bastantes métodos que no se han usado ni una sola vez, por ejemplo los métodos set de la clase Triangulo. Esto provoca que la cobertura sea mas baja.
+
+* **Documentación de código:**
+En la primera versión del código no hemos comentado absolutamente nada, lo cual traerá problemas en un futuro ya que, no nos acordaremos que hacen las funciones o si algún  programador nuevo entra al proyecto se le hará mas difícil entenderlo
 
 * **Nombre de Variables:**
 Tenemos bastantes variables sin nombres significativos, por ejemplo dentro de la clase de triangulo, los lados vienen nombrados solamente por 'a', 'b' y 'c'. Si bien nosotros sabemos que estas se refieren a los lados no podemos tener ningún tipo de garantía de que otro programador lo sepa, o que simplemente dentro de unos meses nos sigamos acordando. La solución a este problema sería cambiar el nombre de las variables por 'ladoA', 'ladoB' y 'ladoC' 
