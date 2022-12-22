@@ -64,3 +64,16 @@ En primer lugar comprobamos si hemos conseguido hacer algún avance. Para ello a
 
 
 Como se puede observar hemos tenido una subida del 26% en cobertura de instrucciones, aunque la cobertura de condiciones no se ha visto modificado, este ha sido un gran avance, aunque aun hay que comprobar si han cumplido con sus objetivos, ya que la cobertura de instrucciones no se puede mejorar mas.
+
+
+Errores antes del mantenimiento:
+
+![image](https://user-images.githubusercontent.com/92325257/209205540-a1e9d7d1-63df-4c9d-b800-456e58b7b1c3.png)
+
+Errores después del mantenimiento:
+
+![image](https://user-images.githubusercontent.com/92325257/209205600-56904a70-49d7-4afa-ad58-033c989063a8.png)
+
+
+Como se puede observar ha habido una reducción del numero de errores.
+
