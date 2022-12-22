@@ -2,6 +2,11 @@
 
 Tras realizar los tests correspondientes hemos obtenido una serie de informes, y tras analizar estos podemos concretar que los errores marcados pueden ser resueltos mediante un mantenimiento preventivo, ya que estos se basan principalmente en errores de estilo, nomenclatura.
 
+La medida de cobertura actual es 74% en instrucciones y 76% en condiciones. Tal y como se puede ver en la siguiente foto:
+
+![image](https://user-images.githubusercontent.com/92325257/209202764-e2ba9856-2b8d-4573-afc5-468b7162c4d0.png)
+
+Para el mantenimientos tomaremos como avance  que estos porcentajes se vean igualados o superados, es decir que no bajen. 
 
 # Definición del plan de mantenimiento
 
@@ -49,3 +54,12 @@ En la primera versión del código no hemos comentado absolutamente nada, lo cua
 * **Nombre de Variables:**
 Tenemos bastantes variables sin nombres significativos, por ejemplo dentro de la clase de triangulo, los lados vienen nombrados solamente por 'a', 'b' y 'c'. Si bien nosotros sabemos que estas se refieren a los lados no podemos tener ningún tipo de garantía de que otro programador lo sepa, o que simplemente dentro de unos meses nos sigamos acordando. La solución a este problema sería cambiar el nombre de las variables por 'ladoA', 'ladoB' y 'ladoC' 
 
+# Comparación del resultado del mantenimiento.
+
+Tras solucionar todos lo errores anteriormente explicados vamos a proceder a comprobar si nuestro mantenimiento ha sido satisfactorio.
+
+En primer lugar comprobamos si hemos conseguido hacer algún avance. Para ello analizaremos la cobertura obtenida en ambos casos.
+
+https://cdn.discordapp.com/attachments/772129264417374228/1055553398679814314/image.png
+
+Como se puede observar hemos tenido una subida del 26% en cobertura de instrucciones, aunque la cobertura de condiciones no se ha visto modificado, este ha sido un gran avance, aunque aun hay que comprobar si han cumplido con sus objetivos, ya que la cobertura de instrucciones no se puede mejorar mas.
